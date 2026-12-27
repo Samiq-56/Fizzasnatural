@@ -1804,6 +1804,55 @@
     <script>
       'use strict';
       /* =====================================================================
+   IMAGE LINKS: sirf '' ke andar apna direct link paste karein
+   Misal: 'almonds': 'https://res.cloudinary.com/xxxx/image/upload/v123/almonds.png',
+   Khali '' chhorne par placeholder hi dikhega.
+   ===================================================================== */
+      const IMAGE_LINKS = {
+        /* --- home page --- */
+        'hero': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798399703/hero.jpg',
+        'story': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798399704/our_story.jpg',
+        /* --- categories --- */
+        'cat-ghee': '',
+        'cat-honey': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798395987/Acachia_honey.jpg',
+        'cat-panjeeri': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798395749/panjeeri.jpg',
+        'cat-ladoo': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396037/Sasme_Ladu.jpg',
+        'cat-dry': '',
+        'cat-seeds': '',
+        'cat-organic': '',
+        'cat-atta': '',
+        'cat-butter': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397878/Butter.jpg',
+        /* --- products --- */
+        
+        'buffalo-desi-ghee': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798395533/WhatsApp_Image_2026-12-27_at_11.17.28_PM.jpg',
+        'acacia-honey': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798395987/Acachia_honey.jpg',
+        'sidar-honey': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397603/sider_Beri.jpg',
+        'small-bee-honey': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396328/Small_bee_honey.jpg',
+        'zaitoon-honey': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396662/Zaitoon_Honey.jpg',
+        'panjeeri': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798395749/panjeeri.jpg',
+        'sesame-ladoo': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396037/Sasme_Ladu.jpg',
+        'almonds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396905/Almond.jpg',
+        'walnuts': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397507/walnet.jpg',
+        'cashews': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396950/Kaju.jpg',
+        'pistachios': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397715/pista.jpg',
+        'raisins': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798399143/meva.jpg',
+        'figs': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798398154/FIG.jpg',
+        
+        'dried-apricots': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798398915/khoobani.jpg',
+        'peanuts': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397961/Penuts.jpg',
+        'chilgoza': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798398550/chilghooza.jpg',
+        'coconut': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798398363/coconut.jpg',
+       
+        'chia-seeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397403/chia_seed.jpg',
+        'flaxseeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396155/Alsi.jpg',
+        'sunflower-seeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397330/Suraj_Mukhee_seed.jpg',
+        'pumpkin-seeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396798/SunFlower_Seed.jpg',
+        
+        'multigrain-atta': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798398234/Multigrain_aata.jpg',
+        'natural-butter': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397878/Butter.jpg',
+      };
+
+      /* =====================================================================
    1) SETTINGS: apni details yahan badlein
    ===================================================================== */
       const CONFIG = {
@@ -1849,32 +1898,7 @@
    id badalne se us ki photo ka naam bhi badlega (images/<id>.jpg).
    ===================================================================== */
       const PRODUCT_LIST = [
-        {
-          id: 'pure-desi-ghee',
-          name: 'Pure Desi Ghee',
-          category: 'ghee',
-          prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
-          inStock: true,
-          featured: false,
-          bestSeller: false,
-          isNew: false,
-          description: 'Traditional desi ghee for cooking, parathas and family recipes.',
-          keywords: 'ghee ghi',
-        },
-        {
-          id: 'cow-desi-ghee',
-          name: 'Cow Desi Ghee',
-          category: 'ghee',
-          prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
-          inStock: true,
-          featured: true,
-          bestSeller: false,
-          isNew: false,
-          description: 'Desi ghee made from cow milk, with a warm golden colour.',
-          keywords: 'ghee gaye',
-        },
+       
         {
           id: 'buffalo-desi-ghee',
           name: 'Buffalo Desi Ghee',
@@ -1902,8 +1926,8 @@
           keywords: 'shehad',
         },
         {
-          id: 'phulai-honey',
-          name: 'Phulai Honey',
+          id: 'sidar-honey',
+          name: 'Sidar (Beri) Honey',
           category: 'honey',
           prices: { '250g': null, '500g': null, '1kg': null },
           salePrices: {},
@@ -1911,7 +1935,7 @@
           featured: false,
           bestSeller: false,
           isNew: false,
-          description: 'Honey from phulai blossoms.',
+          description: 'Honey from sidar blossoms.',
           keywords: 'shehad',
         },
         {
@@ -1928,8 +1952,8 @@
           keywords: 'shehad choti makhi',
         },
         {
-          id: 'pure-natural-honey',
-          name: 'Pure Natural Honey',
+          id: 'zaitoon-honey',
+          name: 'Zaitoon Honey',
           category: 'honey',
           prices: { '250g': null, '500g': null, '1kg': null },
           salePrices: {},
@@ -2044,19 +2068,7 @@
           description: 'Dried figs with a naturally sweet taste.',
           keywords: 'anjeer',
         },
-        {
-          id: 'dried-dates',
-          name: 'Dried Dates (Chuhara)',
-          category: 'dry',
-          prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
-          inStock: true,
-          featured: false,
-          bestSeller: false,
-          isNew: false,
-          description: 'Dried dates for milk, sweets and snacking.',
-          keywords: 'chuhara khajoor',
-        },
+    
         {
           id: 'dried-apricots',
           name: 'Dried Apricots (Khubani)',
@@ -2109,45 +2121,7 @@
           description: 'Dried coconut for sweets and cooking.',
           keywords: 'nariyal khopra',
         },
-        {
-          id: 'dried-plums',
-          name: 'Dried Plums (Aloo Bukhara)',
-          category: 'dry',
-          prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
-          inStock: true,
-          featured: false,
-          bestSeller: false,
-          isNew: false,
-          description: 'Dried plums for chutneys and drinks.',
-          keywords: 'aloo bukhara',
-        },
-        {
-          id: 'mulberries',
-          name: 'Mulberries (Shahtoot)',
-          category: 'dry',
-          prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
-          inStock: true,
-          featured: false,
-          bestSeller: false,
-          isNew: false,
-          description: 'Dried mulberries.',
-          keywords: 'shahtoot',
-        },
-        {
-          id: 'maghaz',
-          name: 'Maghaz',
-          category: 'dry',
-          prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
-          inStock: true,
-          featured: false,
-          bestSeller: false,
-          isNew: false,
-          description: 'Kernels used in sweets and traditional recipes.',
-          keywords: 'magaz',
-        },
+ 
         {
           id: 'chia-seeds',
           name: 'Chia Seeds',
@@ -2200,19 +2174,7 @@
           description: 'Pumpkin seeds for snacks and toppings.',
           keywords: 'kaddu',
         },
-        {
-          id: 'char-magaz',
-          name: 'Char Magaz',
-          category: 'seeds',
-          prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
-          inStock: true,
-          featured: false,
-          bestSeller: false,
-          isNew: false,
-          description: 'A traditional mix of four seed kernels.',
-          keywords: 'charmagaz',
-        },
+
         {
           id: 'multigrain-atta',
           name: 'Multigrain Atta',
@@ -3249,6 +3211,8 @@
         /* asli photos: images/<product-id>.jpg aur images/hero.jpg khud-ba-khud lag jati hain */
         const probe = (src) =>
           new Promise((res) => {
+            const link = IMAGE_LINKS[src.slice(7, -4)]; /* upar diya gaya link pehle */
+            if (link) return res(link.trim());
             const i = new Image();
             i.onload = () => res(src);
             i.onerror = () => res(null);
@@ -3290,5 +3254,9 @@
         setTimeout(start, 2500);
       })();
     </script>
+   
   </body>
 </html>
+
+
+
