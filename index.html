@@ -1844,12 +1844,12 @@
         'chilgoza': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798398550/chilghooza.jpg',
         'coconut': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798398363/coconut.jpg',
        
-        'chia-seeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397403/chia_seed.jpg',
+        'chia-seeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798528068/new_chia_seeds.jpg',
         'flaxseeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396155/Alsi.jpg',
         'sunflower-seeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397330/Suraj_Mukhee_seed.jpg',
         'pumpkin-seeds': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798396798/SunFlower_Seed.jpg',
         
-        'multigrain-atta': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798398234/Multigrain_aata.jpg',
+        'multigrain-atta': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798526078/AATAMULTIGRAIN.jpg',
         'natural-butter': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798397878/Butter.jpg',
 
         'daal-mong': 'https://res.cloudinary.com/kz5ch8eq/image/upload/v1798457550/daalMong.jpg',
@@ -1891,7 +1891,6 @@
           description: 'Pantry staples, simply chosen',
           includes: ['atta', 'butter'],
         },
-        { id: 'atta', name: 'Multigrain Atta', description: 'For your daily roti' },
         { id: 'butter', name: 'Butter', description: 'Soft, creamy and classic' },
         { id: 'nimko', name: 'Nimko', description: 'Crunchy snacks for tea time' },
       ];
@@ -1913,7 +1912,7 @@
           name: 'Buffalo Desi Ghee',
           category: 'ghee',
           prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
+          salePrices: { '250g': 600, '500g': 2000, '1kg': 4000 },
           inStock: true,
           featured: true,
           bestSeller: false,
@@ -1926,7 +1925,7 @@
           name: 'Acacia Honey',
           category: 'honey',
           prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
+          salePrices: { '250g': 800, '500g': 2500, '1kg': 5000 },
           inStock: true,
           featured: true,
           bestSeller: false,
@@ -2244,7 +2243,7 @@
           id: 'nuts-nimko',
           name: 'Nuts Nimko',
           category: 'nimko',
-          prices: { '250g': null, '500g': null, '1kg': null },
+          prices: { '200g': 300 },
           salePrices: {},
           inStock: true,
           description: 'Nimko mixed with nuts.',
@@ -2254,7 +2253,7 @@
           id: 'sweet-sour-nimko',
           name: 'Sweet & Sour Nimko',
           category: 'nimko',
-          prices: { '250g': null, '500g': null, '1kg': null },
+          prices: {'200g': 300 },
           salePrices: {},
           inStock: true,
           description: 'Nimko with a sweet and tangy taste.',
@@ -2264,8 +2263,8 @@
           id: 'spicy-nimko',
           name: 'Spicy Nimko',
           category: 'nimko',
-          prices: { '250g': null, '500g': null, '1kg': null },
-          salePrices: {},
+          prices: { '200g': 300 },
+          salePrices: { },
           inStock: true,
           description: 'Hot and spicy nimko mix.',
           keywords: 'nimco teekhi',
@@ -2276,10 +2275,12 @@
       const GALLERY = [
         'cow-desi-ghee',
         'phulai-honey',
+        'small-bee-honey',
+        'sesame-ladoo',
         'almonds',
         'panjeeri',
         'chia-seeds',
-        'multigrain-atta',
+        'spicy-nimko',
       ];
 
       /* Sirf asli customer reviews, e.g.
@@ -3323,6 +3324,19 @@
         setTimeout(start, 2500);
       })();
     </script>
+
+    <script>
+  document.addEventListener('contextmenu', (e) => e.preventDefault());
+  document.addEventListener('keydown', (e) => {
+    const k = e.key.toLowerCase();
+    const devtools =
+      k === 'f12' ||
+      (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(k)) ||
+      (e.metaKey && e.altKey && ['i', 'j', 'c', 'u'].includes(e.code.slice(-1).toLowerCase())) ||
+      (e.ctrlKey && k === 'u');
+    if (devtools) e.preventDefault();
+  });
+</script>
    
   </body>
 </html>
